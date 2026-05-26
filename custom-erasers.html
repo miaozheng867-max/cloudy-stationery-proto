@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Erasers OEM Manufacturer | Cloudy Stationery</title>
+    <meta name="description" content="12 types of custom erasers — white, 3D, shaped, pencil-topper, kneadable, ink erasers. OEM/ODM, BSCI certified factory. MOQ 2,000-5,000 pcs, sampling 5-7 days.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #1A1A1A; background: #FAFAF8;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+        /* Shared nav */
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: rgba(250,250,248,0.95); backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.04);
+        }
+        nav .container {
+            display: flex; align-items: center; justify-content: space-between; height: 72px;
+        }
+        .nav-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px; font-weight: 700; letter-spacing: -0.3px;
+            color: #2D5A6E; text-decoration: none;
+        }
+        .nav-logo span { font-weight: 400; color: #E8C87A; }
+        .nav-links { display: flex; gap: 36px; align-items: center; }
+        .nav-links a {
+            text-decoration: none; color: #4A5568; font-size: 14px;
+            font-weight: 500; letter-spacing: 0.3px; text-transform: uppercase;
+            transition: color 0.2s; position: relative;
+        }
+        .nav-links a:hover { color: #2D5A6E; }
+        .nav-links a::after {
+            content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+            height: 2px; background: #E8C87A; transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+        .nav-links a:hover::after { transform: scaleX(1); }
+        .nav-cta {
+            background: #2D5A6E; color: #fff !important; padding: 10px 24px;
+            border-radius: 6px; text-transform: none !important; font-weight: 600 !important;
+        }
+        .nav-cta::after { display: none !important; }
+        .nav-cta:hover { background: #234A5A !important; }
+        .nav-dropdown { position: relative; }
+        .nav-dropdown-content {
+            display: none; position: absolute; top: 100%; left: -16px;
+            background: #fff; min-width: 240px; padding: 16px 0;
+            border-radius: 8px; box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            border: 1px solid rgba(0,0,0,0.04);
+        }
+        .nav-dropdown:hover .nav-dropdown-content { display: block; }
+        .nav-dropdown-content a {
+            display: block; padding: 8px 24px; font-size: 13px;
+            text-transform: none !important; color: #4A5568 !important;
+        }
+        .nav-dropdown-content a:hover { background: #F7F8F5; color: #2D5A6E !important; }
+        .nav-dropdown-content a::after { display: none !important; }
+
+        /* Page hero */
+        .page-hero {
+            margin-top: 72px; padding: 80px 0 56px;
+            background: linear-gradient(135deg, #1A2E38, #2D5A6E);
+            position: relative; overflow: hidden;
+        }
+        .page-hero::before {
+            content: ''; position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        .page-hero .container { position: relative; z-index: 2; }
+        .page-hero .breadcrumb { font-size: 13px; color: rgba(255,255,255,0.5); margin-bottom: 24px; }
+        .page-hero .breadcrumb a { color: rgba(255,255,255,0.6); text-decoration: none; }
+        .page-hero .breadcrumb a:hover { color: #E8C87A; }
+        .page-hero h1 { font-size: 48px; color: #fff; margin-bottom: 16px; }
+        .page-hero p { font-size: 16px; color: rgba(255,255,255,0.7); max-width: 600px; line-height: 1.7; }
+        .page-hero .hero-badges { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+        .page-hero .hero-badges span {
+            font-size: 12px; padding: 6px 16px; border-radius: 100px;
+            background: rgba(232,200,122,0.12); color: #E8C87A;
+            border: 1px solid rgba(232,200,122,0.15); font-weight: 500;
+        }
+
+        /* Specs bar */
+        .specs-bar {
+            background: #fff; border-bottom: 1px solid rgba(0,0,0,0.04);
+            padding: 24px 0;
+        }
+        .specs-bar-inner { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; }
+        .spec-item { text-align: center; }
+        .spec-item .label { font-size: 11px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+        .spec-item .value { font-size: 15px; font-weight: 600; color: #2D5A6E; }
+
+        /* Product grid */
+        .product-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 24px; padding: 80px 0;
+        }
+        .product-card {
+            background: #fff; border-radius: 12px; overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.04);
+            transition: all 0.3s;
+        }
+        .product-card:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0,0,0,0.06); }
+        .product-card-img {
+            height: 200px; background: #E8EDF0;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 40px; color: rgba(0,0,0,0.1);
+        }
+        .product-card-body { padding: 24px; }
+        .product-card-body h3 { font-size: 17px; font-family: 'Inter', sans-serif; margin-bottom: 8px; color: #1A1A1A; }
+        .product-card-body p { font-size: 13px; color: #6B7280; line-height: 1.6; margin-bottom: 16px; }
+        .product-card-body .cta-btn {
+            display: inline-block; font-size: 13px; font-weight: 600;
+            color: #2D5A6E; text-decoration: none;
+        }
+        .product-card-body .cta-btn:hover { text-decoration: underline; }
+
+        /* CTA */
+        .cta-section {
+            background: linear-gradient(135deg, #1A2E38, #2D5A6E);
+            text-align: center; padding: 64px 0; color: #fff;
+        }
+        .cta-section h2 { font-size: 32px; margin-bottom: 12px; }
+        .cta-section p { color: rgba(255,255,255,0.6); margin-bottom: 32px; }
+        .cta-section .btn {
+            display: inline-block; background: #E8C87A; color: #1A2E38;
+            padding: 14px 32px; border-radius: 8px; text-decoration: none;
+            font-weight: 600; font-size: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background: #1A1A1A; color: rgba(255,255,255,0.6);
+            padding: 48px 0 24px;
+        }
+        footer .container { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 48px; }
+        footer h4 { font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 600; color: #fff; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; }
+        footer p, footer a { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.8; text-decoration: none; display: block; }
+        footer a:hover { color: #E8C87A; }
+        .footer-bottom {
+            margin-top: 32px; padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            text-align: center; font-size: 13px;
+        }
+
+        @media (max-width: 1024px) { .product-grid { grid-template-columns: repeat(2,1fr); } }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .page-hero h1 { font-size: 32px; }
+            .product-grid { grid-template-columns: 1fr; }
+            footer .container { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 480px) {
+            footer .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <a href="/" class="nav-logo">Cloudy<span>Stationery</span></a>
+        <div class="nav-links">
+            <div class="nav-dropdown">
+                <a href="#">Products</a>
+                <div class="nav-dropdown-content">
+                    <a href="/eraser-materials/">Eraser Materials</a>
+                    <a href="/custom-erasers/">OEM Erasers</a>
+                    <a href="/modeling-clay/">Modeling Clay</a>
+                    <a href="/pencils-markers/">Pencils &amp; Markers</a>
+                    <a href="/pencil-cases/">Pencil Cases</a>
+                    <a href="/sticky-notes/">Sticky Notes</a>
+                </div>
+            </div>
+            <a href="/capabilities/">Capabilities</a>
+            <a href="/about/">About</a>
+            <a href="/contact/" class="nav-cta">Request Quote</a>
+        </div>
+    </div>
+</nav>
+
+<div class="page-hero">
+    <div class="container">
+        <div class="breadcrumb"><a href="/">Home</a> › Products › Custom Erasers</div>
+        <h1>Custom Erasers</h1>
+        <p>12 distinct eraser types — from classic white to 3D novelty shapes. OEM/ODM with full customization on material, color, shape, imprint, and packaging.</p>
+        <div class="hero-badges">
+            <span>PVC-free available</span>
+            <span>EN71 certified</span>
+            <span>Free samples for stock items</span>
+            <span>Sampling 5–7 days</span>
+        </div>
+    </div>
+</div>
+
+<div class="specs-bar">
+    <div class="container">
+        <div class="specs-bar-inner">
+            <div class="spec-item"><div class="label">MOQ</div><div class="value">2,000–5,000 pcs</div></div>
+            <div class="spec-item"><div class="label">Sample Time</div><div class="value">5–7 Days</div></div>
+            <div class="spec-item"><div class="label">Bulk Lead Time</div><div class="value">20–35 Days</div></div>
+            <div class="spec-item"><div class="label">Payment</div><div class="value">30% TT / 70% Before Ship</div></div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="product-grid">
+        <div class="product-card">
+            <div class="product-card-img">◻</div>
+            <div class="product-card-body">
+                <h3>White Eraser</h3>
+                <p>Classic white eraser — smooth, non-smudge, suitable for all pencil types.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">◇</div>
+            <div class="product-card-body">
+                <h3>Special-shaped Printed Erasers</h3>
+                <p>Custom shapes with full-color logo printing. Ideal for brand promotions.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">◎</div>
+            <div class="product-card-body">
+                <h3>Fruit-themed Transparent Erasers</h3>
+                <p>Transparent extruded erasers in fun fruit shapes. Bright, colorful, kid-friendly.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">◆</div>
+            <div class="product-card-body">
+                <h3>3D Erasers</h3>
+                <p>Three-dimensional novelty erasers. Fully customizable mold design.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">◈</div>
+            <div class="product-card-body">
+                <h3>Twisted-shaped Erasers</h3>
+                <p>Twisted/spiral design erasers — eye-catching shapes with excellent erasing performance.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">▣</div>
+            <div class="product-card-body">
+                <h3>Pencil Topper Erasers</h3>
+                <p>Mini erasers that fit on top of pencils. Fun shapes, perfect for school supplies.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">◉</div>
+            <div class="product-card-body">
+                <h3>Kneadable Eraser</h3>
+                <p>Soft, moldable eraser for artists. Excellent for charcoal and graphite work.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">▢</div>
+            <div class="product-card-body">
+                <h3>Custom Ink Eraser</h3>
+                <p>Specially formulated to erase ink marks. For pens and ballpoint corrections.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">◇</div>
+            <div class="product-card-body">
+                <h3>Carving Rubber Eraser Blocks</h3>
+                <p>Solid rubber blocks for hand carving and stamp making. Smooth texture, easy to carve.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">○</div>
+            <div class="product-card-body">
+                <h3>Safe Colored Erasers for Kids</h3>
+                <p>Non-toxic, PVC-free colored erasers. Safety tested for children's use.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">◻</div>
+            <div class="product-card-body">
+                <h3>Custom Shoe Eraser</h3>
+                <p>Shoe-shaped novelty erasers. Custom colors and packaging available.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+        <div class="product-card">
+            <div class="product-card-img">⬡</div>
+            <div class="product-card-body">
+                <h3>Erasers Raw Material</h3>
+                <p>TPR, TPE, PVC raw eraser material for pencil manufacturing. Custom formulation.</p>
+                <a href="#" class="cta-btn">Request Quote →</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cta-section">
+    <div class="container">
+        <h2>Need Custom Erasers for Your Brand?</h2>
+        <p>Tell us your requirements — we'll provide a quote and free sample options within 24 hours.</p>
+        <a href="/contact/" class="btn">Start Your Custom Order →</a>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div>
+            <h4 style="font-family:'Playfair Display',serif; font-size:20px; color:#fff; text-transform:none; letter-spacing:0; margin-bottom:12px;">Cloudy<span style="color:#E8C87A;">Stationery</span></h4>
+            <p>Your trusted OEM/ODM partner for custom stationery — erasers, clay, pencils, cases, and sticky notes. Factory-direct from Shanghai, China.</p>
+        </div>
+        <div>
+            <h4>Products</h4>
+            <a href="/eraser-materials/">Eraser Materials</a>
+            <a href="/custom-erasers/">Custom Erasers</a>
+            <a href="/modeling-clay/">Modeling Clay</a>
+            <a href="/pencils-markers/">Pencils &amp; Markers</a>
+            <a href="/pencil-cases/">Pencil Cases</a>
+            <a href="/sticky-notes/">Sticky Notes</a>
+        </div>
+        <div>
+            <h4>Company</h4>
+            <a href="/about/">About Us</a>
+            <a href="/capabilities/">Capabilities</a>
+            <a href="/samples-moq/">Samples &amp; MOQ</a>
+            <a href="/contact/">Contact</a>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <p>No. 135, Hexiang Road</p>
+            <p>Qingpu District, Shanghai, China</p>
+            <p style="margin-top:12px;">ailingzhao98@gmail.com</p>
+            <p>+86 18021061408</p>
+            <p>WhatsApp: +86 13917129061</p>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2026 Cloudy Stationery. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

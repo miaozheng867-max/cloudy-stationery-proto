@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Cloudy Stationery — OEM/ODM Custom Stationery Manufacturer</title>
+    <meta name="description" content="Get in touch with Cloudy Stationery for OEM/ODM custom stationery. Request a quote, free samples, or discuss your project. Shanghai factory, response within 24 hours.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: #1A1A1A; background: #FAFAF8;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2 { font-family: 'Playfair Display', Georgia, serif; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: rgba(250,250,248,0.95); backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.04);
+        }
+        nav .container {
+            display: flex; align-items: center; justify-content: space-between; height: 72px;
+        }
+        .nav-logo { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; letter-spacing: -0.3px; color: #2D5A6E; text-decoration: none; }
+        .nav-logo span { font-weight: 400; color: #E8C87A; }
+        .nav-links { display: flex; gap: 36px; align-items: center; }
+        .nav-links a { text-decoration: none; color: #4A5568; font-size: 14px; font-weight: 500; letter-spacing: 0.3px; text-transform: uppercase; transition: color 0.2s; position: relative; }
+        .nav-links a:hover { color: #2D5A6E; }
+        .nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; right: 0; height: 2px; background: #E8C87A; transform: scaleX(0); transition: transform 0.3s; }
+        .nav-links a:hover::after { transform: scaleX(1); }
+        .nav-cta { background: #2D5A6E; color: #fff !important; padding: 10px 24px; border-radius: 6px; text-transform: none !important; font-weight: 600 !important; }
+        .nav-cta::after { display: none !important; }
+
+        .page-hero {
+            margin-top: 72px; padding: 80px 0 56px;
+            background: linear-gradient(135deg, #1A2E38, #2D5A6E);
+            position: relative; overflow: hidden;
+        }
+        .page-hero::before {
+            content: ''; position: absolute; inset: 0;
+            background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        .page-hero .container { position: relative; z-index: 2; }
+        .page-hero h1 { font-size: 48px; color: #fff; margin-bottom: 16px; }
+        .page-hero p { font-size: 16px; color: rgba(255,255,255,0.7); max-width: 600px; line-height: 1.7; }
+
+        .contact-grid {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 64px; padding: 80px 0;
+            align-items: start;
+        }
+
+        .contact-form label {
+            display: block; font-size: 13px; font-weight: 600;
+            color: #4A5568; margin-bottom: 6px; text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .contact-form input, .contact-form select, .contact-form textarea {
+            width: 100%; padding: 14px 16px; border: 1px solid #E5E7EB;
+            border-radius: 8px; font-size: 15px; font-family: 'Inter', sans-serif;
+            background: #fff; transition: border-color 0.2s;
+            margin-bottom: 20px;
+        }
+        .contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus {
+            outline: none; border-color: #2D5A6E;
+        }
+        .contact-form textarea { min-height: 140px; resize: vertical; }
+        .contact-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .contact-form .btn-submit {
+            background: #2D5A6E; color: #fff; border: none;
+            padding: 16px 36px; border-radius: 8px; font-size: 15px;
+            font-weight: 600; cursor: pointer; transition: background 0.2s;
+            width: 100%;
+        }
+        .contact-form .btn-submit:hover { background: #234A5A; }
+
+        .contact-info h2 { font-size: 28px; margin-bottom: 24px; }
+        .contact-info p { font-size: 15px; color: #4A5568; line-height: 1.7; margin-bottom: 8px; }
+        .contact-info .info-block {
+            padding: 24px 0; border-bottom: 1px solid #E5E7EB;
+        }
+        .contact-info .info-block:last-child { border-bottom: none; }
+        .contact-info .info-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #9CA3AF; margin-bottom: 8px; }
+        .contact-info .info-value { font-size: 15px; color: #1A1A1A; font-weight: 500; }
+        .contact-info .info-value a { color: #2D5A6E; text-decoration: none; }
+        .contact-info .info-value a:hover { text-decoration: underline; }
+
+        .map-section {
+            height: 320px; background: #E8EDF0; border-radius: 12px;
+            margin-top: 32px; display: flex; align-items: center;
+            justify-content: center; font-size: 14px; color: #9CA3AF;
+        }
+
+        .response-card {
+            background: #fff; border-radius: 12px; padding: 24px;
+            border: 1px solid rgba(0,0,0,0.04); margin-top: 32px;
+        }
+        .response-card h3 { font-family: 'Inter', sans-serif; font-size: 15px; color: #1A1A1A; margin-bottom: 8px; }
+        .response-card p { font-size: 14px; color: #6B7280; line-height: 1.6; }
+
+        @media (max-width: 768px) {
+            .page-hero h1 { font-size: 32px; }
+            .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+            .contact-form .form-row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <a href="/" class="nav-logo">Cloudy<span>Stationery</span></a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/contact/" class="nav-cta" style="background:#E8C87A; color:#1A2E38 !important;">Request Quote</a>
+        </div>
+    </div>
+</nav>
+
+<div class="page-hero">
+    <div class="container">
+        <h1>Get in Touch</h1>
+        <p>Tell us about your project — we'll respond within 24 hours with a tailored proposal, sample options, and pricing.</p>
+    </div>
+</div>
+
+<div class="container">
+    <div class="contact-grid">
+        <div class="contact-form">
+            <form>
+                <div class="form-row">
+                    <div>
+                        <label>Your Name *</label>
+                        <input type="text" placeholder="Your full name" required>
+                    </div>
+                    <div>
+                        <label>Company</label>
+                        <input type="text" placeholder="Company name">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div>
+                        <label>Email *</label>
+                        <input type="email" placeholder="your@email.com" required>
+                    </div>
+                    <div>
+                        <label>Phone / WhatsApp</label>
+                        <input type="tel" placeholder="+1 234 567 8900">
+                    </div>
+                </div>
+                <label>Product Interest *</label>
+                <select required>
+                    <option value="">Select a product category</option>
+                    <option>Eraser Raw Materials</option>
+                    <option>Custom Erasers</option>
+                    <option>Modeling Clay</option>
+                    <option>Pencils &amp; Markers</option>
+                    <option>Pencil Cases</option>
+                    <option>Sticky Notes</option>
+                    <option>Multiple / Full Range</option>
+                </select>
+                <div class="form-row">
+                    <div>
+                        <label>Estimated Quantity</label>
+                        <input type="text" placeholder="e.g. 5,000 pcs">
+                    </div>
+                    <div>
+                        <label>Target Market</label>
+                        <input type="text" placeholder="e.g. USA, Europe">
+                    </div>
+                </div>
+                <label>Your Requirements *</label>
+                <textarea placeholder="Describe your product idea — material preference, size, color, logo/printing, packaging, budget timeline..." required></textarea>
+                <label>Attach Reference (optional)</label>
+                <input type="file" style="padding:10px;">
+                <button type="submit" class="btn-submit">Send Inquiry →</button>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+
+            <div class="info-block">
+                <div class="info-label">Factory Address</div>
+                <div class="info-value">No. 135, Hexiang Road,<br>Qingpu District, Shanghai, China</div>
+            </div>
+
+            <div class="info-block">
+                <div class="info-label">Email</div>
+                <div class="info-value"><a href="mailto:ailingzhao98@gmail.com">ailingzhao98@gmail.com</a></div>
+            </div>
+
+            <div class="info-block">
+                <div class="info-label">Phone</div>
+                <div class="info-value"><a href="tel:+8618021061408">+86 180 2106 1408</a></div>
+            </div>
+
+            <div class="info-block">
+                <div class="info-label">WhatsApp</div>
+                <div class="info-value"><a href="https://wa.me/8613929129061">+86 139 1712 9061</a></div>
+            </div>
+
+            <div class="info-block">
+                <div class="info-label">Business Hours</div>
+                <div class="info-value">Monday – Saturday<br>9:00 AM – 6:00 PM (CST, UTC+8)</div>
+            </div>
+
+            <div class="response-card">
+                <h3>⏱ Expected Response Time</h3>
+                <p>We aim to reply to all inquiries within 24 hours on business days. For urgent matters, contact us via WhatsApp or phone.</p>
+            </div>
+
+            <div class="response-card" style="margin-top:12px;">
+                <h3>📦 Free Samples</h3>
+                <p>Free samples available for our standard products. You only pay shipping. Custom sample production takes 5–7 days.</p>
+            </div>
+
+            <div class="map-section">
+                Map: No. 135, Hexiang Road, Qingpu, Shanghai
+                <br>(Google Maps embed placeholder)
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
